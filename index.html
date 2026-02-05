@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cassava - Ultra Modern Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <div class="noise-bg"></div>
+    
+    <div class="container">
+        <nav class="sidebar">
+            <div class="logo">
+                <i class="fas fa-bolt"></i>
+            </div>
+            
+            <div class="menu-items">
+                <div class="nav-item active" data-target="home" title="Tổng quan"><i class="fas fa-house-user"></i></div>
+                <div class="nav-item" data-target="skills" title="Kỹ năng"><i class="fas fa-layer-group"></i></div>
+                <div class="nav-item" data-target="projects" title="Dự án"><i class="fas fa-cube"></i></div>
+                <div class="nav-item" data-target="contact" title="Liên hệ"><i class="fas fa-paper-plane"></i></div>
+            </div>
+            
+            <div class="settings">
+                <div class="nav-item"><i class="fas fa-file-arrow-down"></i></div>
+            </div>
+        </nav>
+        
+        <main class="main-content">
+            
+            <div id="home" class="tab-content active-tab">
+                <div class="glow-orb red-orb"></div>
+                <div class="glow-orb blue-orb"></div>
+                
+                <header class="hero-section glass-panel">
+                    <div class="hero-text">
+                        <span class="rank-tag">UI/UX & FRONTEND</span>
+                        <h1>CREATIVE <br><span class="highlight">DEVELOPER.</span></h1>
+                        <p>Xin chào, tôi là <strong>Cassava</strong>. Tôi thiết kế những trải nghiệm kỹ thuật số đắm chìm và giao diện tương lai.</p>
+                        
+                        <div class="cta-group">
+                            <button class="btn-neon" onclick="document.querySelector('[data-target=\'projects\']').click()">
+                                Explore Work <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-image-container">
+                        <img src="img/avatar.jpg" alt="Avatar Cassava" class="tilt-effect" onerror="this.src='https://images.contentstack.io/v3/assets/blt731acb42bb3d1659/bltd64b73b5444a8062/5f5170d76785230d41e17d68/TFT_Fates_Pengu_Featherknight.png';">
+                        <div class="floating-icons">
+                            <i class="fab fa-react" style="--d:0s; --c:var(--neon-blue)"></i>
+                            <i class="fab fa-js" style="--d:1.5s; --c:#f7df1e"></i>
+                            <i class="fab fa-figma" style="--d:3s; --c:var(--neon-purple)"></i>
+                        </div>
+                    </div>
+                </header>
+                
+                <section class="dashboard-grid">
+                    <div class="card info-card glass-card tilt-effect">
+                        <div class="card-body">
+                            <i class="fas fa-terminal card-icon"></i>
+                            <h2>Design <span class="highlight">&</span> Code</h2>
+                            <p>Kết hợp tư duy Logic chặt chẽ và cảm quan Nghệ thuật bay bổng.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card stats-card glass-card tilt-effect">
+                        <div class="circle-chart">
+                            <div class="inner-circle">
+                                <strong class="number">3+</strong>
+                                <span class="label">Years Exp.</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            
+            <div id="skills" class="tab-content">
+                <h2 class="section-title">TECH ARSENAL</h2>
+                <div class="dashboard-grid">
+                    <div class="card glass-card tilt-effect">
+                        <div class="card-header"><i class="fas fa-code"></i> Coding Stack</div>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <span>HTML5 / CSS3 / ES6+</span>
+                                <div class="progress-bar">
+                                    <div class="progress blue" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span>ReactJS / NextJS</span>
+                                <div class="progress-bar">
+                                    <div class="progress purple" style="width: 85%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card glass-card tilt-effect">
+                        <div class="card-header"><i class="fas fa-paint-brush"></i> Design Tools</div>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <span>Figma / UI UX</span>
+                                <div class="progress-bar">
+                                    <div class="progress orange" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span>Blender 3D</span>
+                                <div class="progress-bar">
+                                    <div class="progress red" style="width: 65%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="projects" class="tab-content">
+                <h2 class="section-title">FEATURED WORK</h2>
+                <div class="projects-container">
+                    <div class="nft-card tilt-effect">
+                        <div class="nft-image" style="background: linear-gradient(45deg, var(--neon-purple), var(--neon-blue));">
+                            <i class="fas fa-gamepad"></i>
+                        </div>
+                        <div class="nft-content">
+                            <h3>Gaming Dashboard Hub</h3>
+                            <p>Giao diện quản lý game thời gian thực.</p>
+                        </div>
+                        <div class="nft-action">
+                            <button class="btn-glass">View Case Study</button>
+                        </div>
+                    </div>
+                    <div class="nft-card tilt-effect">
+                        <div class="nft-image" style="background: linear-gradient(45deg, var(--neon-blue), var(--neon-green));">
+                            <i class="fas fa-wallet"></i>
+                        </div>
+                        <div class="nft-content">
+                            <h3>Web3 Crypto Wallet</h3>
+                            <p>Ví điện tử phi tập trung an toàn.</p>
+                        </div>
+                        <div class="nft-action">
+                            <button class="btn-glass">View Case Study</button>
+                        </div>
+                    </div>
+                    <div class="nft-card tilt-effect">
+                        <div class="nft-image" style="background: linear-gradient(45deg, var(--neon-orange), var(--neon-red));">
+                            <i class="fas fa-vr-cardboard"></i>
+                        </div>
+                        <div class="nft-content">
+                            <h3>VR Experience Landing</h3>
+                            <p>Trang đích giới thiệu sản phẩm thực tế ảo.</p>
+                        </div>
+                        <div class="nft-action">
+                            <button class="btn-glass">View Case Study</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="contact" class="tab-content">
+                <div class="glow-orb red-orb" style="top: 50%; left: 50%; transform: translate(-50%, -50%);"></div>
+                <div class="contact-terminal glass-panel tilt-effect">
+                    <div class="terminal-header">
+                        <div class="dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <span>contact_cassava.exe</span>
+                    </div>
+                    <div class="terminal-body">
+                        <h2>LET'S COLLABORATE.</h2>
+                        <p>> Initiating connection protocol...</p>
+                        <p>> Status: Available for freelance work.</p>
+                        <div class="contact-links">
+                            <a href="mailto:cassava@email.com" class="terminal-btn">
+                                <i class="fas fa-envelope"></i> Send Email
+                            </a>
+                            <a href="#" class="terminal-btn outline">
+                                <i class="fab fa-linkedin-in"></i> LinkedIn
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </main>
+    </div>
+    
+    </div>
+    <div class="floating-social-bar">
+        <a href="https://facebook.com/" target="_blank" class="fs-link fb" title="Facebook">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://instagram.com/xh.xuanhoa" target="_blank" class="fs-link ins" title="Instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://x.com/" target="_blank" class="fs-link x" title="X (Twitter)">
+            <i class="fa-brands fa-x-twitter"></i>
+        </a>
+        <a href="https://github.com/" target="_blank" class="fs-link git" title="GitHub">
+            <i class="fab fa-github"></i>
+        </a>
+        <div class="fs-line"></div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+
+</html>
